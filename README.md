@@ -52,18 +52,6 @@ Security-first design, least-privilege access, and CI that blocks a merge until 
   <img alt="Data: SQL, PostgreSQL, Python, Apache Spark, AWS Glue. Build: C# / .NET, Kubernetes, Helm, Docker, Git, GitHub Actions." src="assets/stack-light.svg" width="100%">
 </picture>
 
-## From the notebook
-
-A small PostgreSQL toolkit for **partitioned log tables**, kept as gists:
-
-| Step | Script |
-|---|---|
-| Set up | [Sandbox database](https://gist.github.com/diegostammer/ff27de83011e8f3fa7d3645414895a4f) · [Log table](https://gist.github.com/diegostammer/64df4c3b0692a179c0b3fb16d15295fd) · [Seed data](https://gist.github.com/diegostammer/554ec1b8469d4dd3e9126e314a00c855) |
-| Partition | [Partitioned log table](https://gist.github.com/diegostammer/0f1f16dbc054ee45270d21f827dfdb85) · [Attach a table as a partition](https://gist.github.com/diegostammer/8cf83001a2b742abb3366a0c656fa005) · [Detach / attach](https://gist.github.com/diegostammer/b2783d171e60d5fc7abfd8c92d466dc6) |
-| Archive | [Archive table](https://gist.github.com/diegostammer/763301eeb28e803d0928816369bc12a8) · [Archive on delete (trigger)](https://gist.github.com/diegostammer/91a333c4285e38da16daa2fc715eb703) · [Partitioned archive](https://gist.github.com/diegostammer/a6df1be6c070ee907ac270251411adeb) |
-
-All scripts: [gist.github.com/diegostammer](https://gist.github.com/diegostammer)
-
 ## Currently
 
 - Building Tutela's control plane: SSO, signed policy bundles and an audit trail you can verify offline.
