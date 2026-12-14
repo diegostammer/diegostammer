@@ -67,6 +67,6 @@ All scripts: [gist.github.com/diegostammer](https://gist.github.com/diegostammer
 ## Currently
 
 - Building Tutela's control plane: SSO, signed policy bundles and an audit trail you can verify offline.
-- Getting DUDE's PostgreSQL driver to its first milestone.
+- Bringing SQL Server and Azure SQL to DUDE, on Windows and Linux.
 
 <p align="right"><sub><code>SELECT 'thanks for stopping by';</code></sub></p>
